@@ -1,1 +1,2 @@
 # Shopping_App
+I created Max Fashion, an online shopping web application where users can browse and purchase fashion products for men, women, and kids. The website allows users to view products by category, check product details, and add items to the cart. An admin panel is included to manage product data such as adding, updating, and deleting items. The project was built with a focus on a clean interface, smooth navigation, and real-time data handling using backend integration.
